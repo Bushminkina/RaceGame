@@ -16,6 +16,8 @@ namespace Race
 	{
 		public RaceGame()
 		{
+
+		
 			InitializeComponent();
 		}
 
